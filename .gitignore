@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.streamlit/secrets.toml
+data/
+models/
+outputs/
+runs/
+.kaggle/
+mood_chatbot.db
